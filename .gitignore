@@ -1,0 +1,19 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual Environment
+venv/
+ENV/
+env/
+.env
+
+# Testing / logs
+.pytest_cache/
+bot.log
+trading_bot_submission.zip
+
+# IDEs
+.vscode/
+.idea/
